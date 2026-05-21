@@ -1,0 +1,22 @@
+@import "tailwindcss";
+:root{
+--Text: hsl(200, 15%, 8%);
+--Input: hsl(0, 0%, 50%);
+--Background: hsl(0, 0%, 99%);
+--Elements: hsl(0, 100%, 100%);
+
+}
+[data-theme="dark"]{
+--Elements: hsl(209, 23%, 22%);
+--Background: hsl(207, 26%, 17%);
+--Text: hsl(0, 100%, 100%);
+}
+
+body{
+  background-color: var(--Background);
+   color: var(--Text);
+}
+
+ 
+
+
